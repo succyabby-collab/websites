@@ -8,15 +8,15 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background: green;
+    background: #0A2540;
     padding: 1rem 2rem;
     box-shadow: 0.2px 4px rgb(0, 0, 0.5);
     position: relative;
-}
-.Logo img{
+ }
+.Logo{
     font-weight: bold;
     font-size: 1.5rem;
-    color:blue;
+    color: white;
 }
 
 .nav-link{
@@ -27,7 +27,7 @@
 
 .nav-link a{
     text-decoration: none;
-    color: darkkhaki;
+    color: white;
     font-size: 0.95rem;
 
 }
@@ -56,7 +56,7 @@
             top: 100%;
             left: 0;
             width: 100%;
-            background: blue;
+            background-image:white;
             flex-direction: column;
             padding: 1rem 2rem;
             box-shadow: 0.4px 6px rgb(0, 0, 0.5);
@@ -65,12 +65,142 @@
         }
 
         .nav-link.active {
+            background-color: #0A2540;
             display: flex;
 
         
        }
+}
+    body{
+        color:white;
+        font-family: cursive;
+        line-height: 1.6;
+    }
+
+    .simple-section{
+        background-image: url(donbosco.jpg);
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        text-align: center;
+        align-items: center;
+        padding: 0;
+        width: 100%;
+        height: 90vh;
+    }
+    .container{
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+        display: block;
+    }
+    .simple-section h2{
+        color: white;
+        font-size: 2.5rem;
+    }
+    .simple-section p{
+        font-size: 1.2rem;
+        color:white;
+        margin-bottom: 20px;
+    }
+    .simple-section p{
+        font-size: 1.2rem;
+        margin-bottom: 20px;
 
     }
+    .btn {
+        display: inline-block;
+        background-color:#ff7a00;
+        color:white;
+        padding: 10px 20px;
+        text-decoration: none;
+        border-radius: 5px;
+        
+    }
+    .btn:hover {
+        background-color:black;
+    }
+    .simple-section1{
+        background-color: green;
+        width: 100%;
+        height: 90vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border: 1px solid #ccc;
+        margin: 5px;
+    }
+    .about-img{
+        border-radius: 5px;
+        margin-bottom: 20px;
+    }
+
+    .simple-section1 h2{
+        color: white;
+        font-size: 2.5rem;
+    }
+.service{
+        display:grid;
+        grid-template-columns: repeat(3, 280px);
+        text-align: center;
+        align-items: center;
+        gap: 25px;
+        justify-content: center;
+        padding: 2rem 5%;
+        background-color: white;
+    }
+    .service > div {
+        padding: 20px;
+        border: 2px solid green;
+        border-radius: 10px;
+        background-color: #0A2540;
+        color: white;
+    }
+    .service > h2, .service >p{
+        grid-column: 1 / -1;
+        text-align: center;
+        color:black;
+        font-size: 2rem;
+        text-transform: capitalize;
+    }
+    .form-section{
+        background-color: white;
+        padding: 2rem 5%;
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+    }
+    .form-section form, .form-image{
+        /*Take 50% width minus gap on wide screens stacks at 100% below 300px */
+        flex:1 1 300px;
+    }
+    .form-section input, .form-section textarea, .form-section button{
+        width: 100%;
+        padding: 0.75rem;
+        font-size: 1rem;
+    }
+    /* 3. footer section ( wraps clearly on smaller screens) */
+    footer{
+        padding: 1rem 5%;
+        display: center;
+        align-items: center;
+        gap: 20px;
+        text-align: center;
+        color: white;
+        background-color: black;
+    }
     
+    .img-section {
+        display: flex;
+        text-align: center;
+        margin: 20px;
+        padding: 40px 20px;
+    }
+
+    
+
+
 
     
